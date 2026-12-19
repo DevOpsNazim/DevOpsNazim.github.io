@@ -1,0 +1,7 @@
+{
+  "android": { "latestVersion": "1.2.0", "minimumVersion": "1.0.0", "critical": false },
+  "ios": { "latestVersion": "1.2.0", "minimumVersion": "1.0.0", "critical": false },
+  "message": {
+    "en": "This version of QR Scan is no longer supported. Please update to keep scanning safely."
+  }
+}
